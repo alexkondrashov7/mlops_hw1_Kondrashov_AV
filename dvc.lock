@@ -47,8 +47,12 @@ stages:
       hash: md5
       md5: 6305639979d76844395ac66803133114
       size: 290
+    - path: params.yaml
+      hash: md5
+      md5: 4cdc99b42ffe066b99496f42e6b061ef
+      size: 120
     outs:
     - path: src/model/model.pkl
       hash: md5
-      md5: 1d097090e84b269644ba6c1981dddc3b
-      size: 217345
+      md5: 96f8a103c78dc9f24e1633b5560ee37a
+      size: 321697

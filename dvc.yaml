@@ -1,0 +1,24 @@
+ stages:
+    prepare:
+        cmd: python src/prepare.py
+        deps:
+            - src/prepare.py
+            - data/raw/wine.csv
+            - requirements.txt
+        outs:
+            - data/prod/X_train.csv
+            - data/prod/X_test.csv
+            - data/prod/y_train.csv
+            - data/prod/y_test.csv
+    train:
+        cmd: python src/train.py
+        deps:
+            - data/prod/X_train.csv
+            - data/prod/X_test.csv
+            - data/prod/y_train.csv
+            - data/prod/y_test.csv
+            - params.yaml
+            - requirements.txt
+        outs:
+            - src/model/model.pkl
+            
