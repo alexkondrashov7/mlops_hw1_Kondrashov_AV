@@ -4,7 +4,7 @@
 
 Любой пользователь может развернуть проект так:
 ```
-git clone <repo>
+git clone https://github.com/alexkondrashov7/mlops_hw1_Kondrashov_AV.git
 pip install -r requirements.txt 
 dvc pull
 dvc repro
